@@ -96,9 +96,10 @@ Optional development setup: install requirements-dev.txt in your own environment
 then run `python -m bandit -r opcode_inspector scripts`. No new environment or
 dependency installation was needed for local verification. The dev dependency
 is directly version-pinned; transitive artifact hashes are not locked.
-Prepared tests/Bandit, CodeQL and Dependabot workflows have immutable Action
-pins. Hosted checks, repository protections and security eligibility have not
-been verified because this repository is local and unpublished.
+The [hosted checks](https://github.com/jfrance167/pickle-opcode-inspector/actions/workflows/checks.yml)
+use Ubuntu 24.04 for the reviewed CPython 3.13.7 build. The interpreter and
+standard-library source checks remain mandatory. Consult each commit’s run
+for results. The original local verification record covers Windows only.
 
 ## Sources, license and learning
 
